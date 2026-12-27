@@ -1,17 +1,18 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.svg" alt="StrayHound: we don’t wait for the trail, we follow it" width="100%">
+</p>
 
-<img src="banner.svg" alt="StrayHound" width="100%">
+<h3 align="center">A CTF pack. No master. Only the hunt.</h3>
 
-### 🩸 No master. No leash. Only the hunt.
+<p align="center">
+  Web · Pwn · Reversing · Crypto · Forensics · OSINT<br>
+  <i>Still learning. Still fighting.</i>
+</p>
 
-*Born in Morocco, raised on locked doors.*<br>
-*While the city sleeps, the pack has its nose to the ground.*
+<p align="center">
+  <a href="https://strayhound.team"><b>The den</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/StrayHounds/strayhound-trails"><b>The trails</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/StrayHounds/strayhound-security"><b>Report a weakness</b></a>
+</p>
 
-```text
-some trails run cold.
-none are abandoned.
-```
-
-<sub>影 · you won't hear us coming · 影</sub>
-
-</div>
+<p align="center"><sub>Some trails run cold. None are abandoned.</sub></p>
